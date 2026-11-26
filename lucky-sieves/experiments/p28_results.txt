@@ -1,0 +1,4 @@
+generated (110s)
+control (lucky)    one-fit slopes 0.326 0.286 0.356 0.360  | sub-window slopes 0.341 0.317 0.369 0.361   (212s)
+quench h=0.15      one-fit slopes 0.246 1.084 -0.105 0.196  | sub-window slopes 0.328 0.331 0.331 0.334   (286s)
+quench h=0.5       one-fit slopes 0.435 0.388 0.344 0.304  | sub-window slopes 0.429 0.375 0.369 0.300   (385s)

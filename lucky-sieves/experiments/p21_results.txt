@@ -1,0 +1,14 @@
+decade slopes of the sieve error (1e5..1e9); list's own exponent on 1e4..1e7
+taper 1e+03  h=0.20  list exp +0.17  sieve slopes 0.26 0.24 0.24
+taper 1e+03  h=0.33  list exp +0.31  sieve slopes 0.36 0.34 0.32
+taper 1e+03  h=0.40  list exp +0.38  sieve slopes 0.38 0.38 0.38
+taper 1e+03  h=0.50  list exp +0.49  sieve slopes 0.44 0.47 0.48
+taper 1e+04  h=0.20  list exp +0.17  sieve slopes 0.34 0.26 0.21
+taper 1e+04  h=0.33  list exp +0.31  sieve slopes 0.41 0.34 0.32
+taper 1e+04  h=0.40  list exp +0.38  sieve slopes 0.44 0.39 0.38
+taper 1e+04  h=0.50  list exp +0.49  sieve slopes 0.48 0.48 0.48
+taper 1e+05  h=0.20  list exp +0.28  sieve slopes 0.49 0.41 0.26
+taper 1e+05  h=0.33  list exp +0.40  sieve slopes 0.52 0.47 0.35
+taper 1e+05  h=0.40  list exp +0.47  sieve slopes 0.53 0.51 0.41
+taper 1e+05  h=0.50  list exp +0.56  sieve slopes 0.56 0.57 0.49
+(237s)

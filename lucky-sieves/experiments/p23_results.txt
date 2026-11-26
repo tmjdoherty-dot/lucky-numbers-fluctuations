@@ -1,0 +1,4 @@
+(197s)  decades 1e5..1e9 (rms E, local fits) and slopes; lucky for reference: 0.31 0.32 0.29 0.36
+control: lucky steps to 1e6    2.7     5.5    11.6    22.4    51.0   slopes 0.313 0.324 0.286 0.357
+forced h=0.5 up to 1e6      2.0     5.0    13.9    34.1    75.6   slopes 0.398 0.441 0.390 0.345
+forced h=0.15 up to 1e6     4.7     8.9    15.7   190.5   229.4   slopes 0.275 0.245 1.084 0.081

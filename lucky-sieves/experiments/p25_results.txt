@@ -1,0 +1,10 @@
+matched list exponents computed (183s)
+decade pair            map slope s [16,84]       fixed point h* [16,84]        universal (7 sieves)
+1e5-6 -> 1e6-7        0.484 [0.445,0.523]     0.367 [0.357,0.378]          0.314
+1e6-7 -> 1e7-8        0.735 [0.696,0.779]     0.401 [0.384,0.422]          0.319
+1e7-8 -> 1e8-9        0.846 [0.816,0.878]     0.305 [0.284,0.326]          0.358
+pooled last two pairs: s = 0.782, h* = 0.367  (universal mean of those pairs 0.339)
+  matched vs unmatched list exponent (mean over lists): 0.327 0.348 0.364 vs 0.349
+
+(2) lucky, M = 128, 200 points on [1e8,1e9]: sum_m E[e_m^2] = 4990; sum_m 2E[(1-lam)D e] = -2547; E[D_1^2] = 2211, E[D_(M+1)^2] = 891
+    cross terms <= 0 for 74% of m (note: a 2000-point rerun, p27_cross.py, gives -879; the 200-point value is noisy)

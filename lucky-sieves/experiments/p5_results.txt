@@ -1,0 +1,8 @@
+(238s)  chain over ALL steps (k <= total count)
+steps         L  old chain  all-steps chain   measured random phase
+lucky      1000      0.567            0.586          (0.584, 0.586)
+lucky     10000      0.438            0.462          (0.459, 0.464)
+lucky    100000      0.307            0.337          (0.323, 0.355)
+hawk       1000      0.570            0.589          (0.592, 0.596)
+hawk      10000      0.439            0.465          (0.478, 0.471)
+hawk     100000      0.308            0.340          (0.338, 0.331)

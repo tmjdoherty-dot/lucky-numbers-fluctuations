@@ -1,0 +1,6 @@
+(13s) M=128, 2000 points: sum E[e^2] = 4907; cross total = -879 (check E[D1^2] = 2662 <= 3945 + lam^2 terms)
+  lambda-feedback part      :        4  ( -0.5% of cross)
+  small-step part S         :      -29  (  3.3%)
+  late-late part LL         :     -866  ( 98.5%)
+  remainder (lam inside D)  :       12  ( -1.3%)
+  centred: S 11, LL -886;  corr(D_(M+1), sum_m e_m) = +0.007; means: E[D_(M+1)] = -6.0, mean of sum e_m = 6.6

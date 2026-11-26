@@ -1,0 +1,19 @@
+(70s)  N = 1e+08, statistics on [1e7, 1e8]
+
+steps        phase                                   L=1000   L=10000  L=100000    rep10    corr1
+lucky        aligned: rank k (origin 0)               0.510     0.298     0.114   0.1533  -0.0411   identical to lucky: True
+lucky        first: rank 1 (origin 1)                 0.503     0.294     0.119   0.1533  -0.0407
+lucky        rank k-1 (origin -1)                     0.510     0.297     0.113   0.1533  -0.0411
+lucky        half: rank k/2 (no common origin)        0.507     0.307     0.355   0.1452  -0.0318
+lucky        constant: rank c0 = 3                    0.503     0.294     0.119   0.1533  -0.0407
+lucky        constant: rank c0 = 5                    0.503     0.294     0.118   0.1533  -0.0407
+lucky        random #1                                0.584     0.459     0.323   0.1542  -0.0293
+lucky        random #2                                0.586     0.464     0.355   0.1537  -0.0295
+hawkins      aligned: rank k (origin 0)               0.540     0.386     0.282   0.1429  -0.0310
+hawkins      first: rank 1 (origin 1)                 0.535     0.383     0.274   0.1425  -0.0357
+hawkins      random #1                                0.592     0.478     0.338   0.1439  -0.0269
+hawkins      random #2                                0.596     0.471     0.331   0.1460  -0.0286
+hawkins-odd  aligned: rank k (origin 0)               0.321     0.216     0.196   0.0571  -0.0443
+hawkins-odd  first: rank 1 (origin 1)                 0.324     0.216     0.211   0.0570  -0.0442
+hawkins-odd  random #1                                0.342     0.247     0.170   0.0561  -0.0331
+hawkins-odd  random #2                                0.342     0.244     0.159   0.0552  -0.0323

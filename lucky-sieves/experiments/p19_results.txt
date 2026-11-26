@@ -1,0 +1,7 @@
+(A) J_m == G(y_m) at 576032 of 576032 non-degenerate (point, m) pairs, m <= 32 (11s)
+G~ slope range on [1e3,6e7]: 0.0489 .. 0.1163 (theorem needs 0 <= slope <= 1)
+M=  32: non-degenerate at 100% of points; |C - A_hat| mean     70.0 max    218.9; |T_M+1 - F| mean     84.6 (<= 2*#small = 139861); sum|e_m| mean    221.5; inequality violated at 0 points
+M= 128: non-degenerate at 100% of points; |C - A_hat| mean     37.0 max    158.1; |T_M+1 - F| mean     23.1 (<= 2*#small = 42515); sum|e_m| mean    589.7; inequality violated at 0 points
+M= 512: non-degenerate at 96% of points; |C - A_hat| mean     50.1 max    183.5; |T_M+1 - F| mean     14.4 (<= 2*#small = 13195); sum|e_m| mean   1520.5; inequality violated at 0 points
+M=2048: non-degenerate at 0% of points; |C - A_hat| mean    153.9 max    353.5; |T_M+1 - F| mean      9.4 (<= 2*#small = 4196); sum|e_m| mean   4124.8; inequality violated at 0 points
+(34s)

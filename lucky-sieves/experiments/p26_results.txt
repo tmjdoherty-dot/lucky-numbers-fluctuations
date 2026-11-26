@@ -1,0 +1,4 @@
+(201s) decades [1e5,1e6]..[1e8,1e9]: rms with one fit per decade | with 10 sub-window fits
+control (lucky)    full     5.5    11.6    22.4    51.0  slopes 0.324 0.286 0.357  | sub    4.7   10.2   21.4   50.1  slopes 0.341 0.320 0.370
+forced h=0.5       full     5.0    13.9    34.1    75.6  slopes 0.441 0.390 0.345  | sub    4.8   13.1   31.4   73.5  slopes 0.437 0.381 0.369
+forced h=0.15      full     8.9    15.7   190.5   229.3  slopes 0.245 1.084 0.080  | sub    6.9   14.7   31.6   68.4  slopes 0.329 0.332 0.336
