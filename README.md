@@ -1,5 +1,25 @@
 Author: Thomas Doherty, with computational and proof assistance from Claude (Anthropic)
 
+## Quick Questions
+
+**What does "counting error" mean?**
+E(x) = C(x) − S(x), where C(x) = #{lucky numbers ≤ x} and S(x) is a smooth
+trend (a1·x + a2·x/ln x + … + a5·x/ln⁴x + a6) fitted separately on each
+decade [10^k, 10^(k+1)]. So it's the fluctuation around a local trend, not
+around a theoretical main term. Its rms grows roughly like x^0.33–0.36,
+against about x^0.44 for the primes with the same procedure.
+
+**Isn't the last-digit bias just missing residue classes?**
+Essentially yes. After the steps 2, 3, 7, 9, lucky numbers lie in only 32
+classes mod 126. Thinning those at random gives 15.32% repeats (observed:
+15.33%), against 14.4% for integers ≡ 1, 3 (mod 6) at the same density.
+
+**What do "sieve error" and "regularity" mean?**
+For a step list k_j, let G(y) = #{j : k_j + j − 1 ≤ y}. "Regularity" is
+|G − G̃| ≤ A·y^h for a smooth G̃ (smaller h = more regular). "Sieve error" is
+how far the sieve's count is from an explicit approximant built from G̃.
+The bound: error ≤ K·x^(1/(2−h)).
+
 # lucky-sieves
 
 **Lucky numbers are more orderly than primes, and the order comes from how the sieve deletes.**
